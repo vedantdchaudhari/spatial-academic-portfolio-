@@ -1,0 +1,104 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg-primary: #f7f4ed;
+  --bg-secondary: #efece4;
+  --bg-surface: #fbf9f4;
+  --border-color: #ddd6c7;
+  --text-primary: #1a1d21;
+  --text-secondary: #4e545e;
+  --text-muted: #767d87;
+  --accent-orange: #d95d39;
+  --accent-orange-hover: #c04a28;
+  --accent-cobalt: #2563eb;
+  --accent-emerald: #10b981;
+  --grid-line: rgba(37, 99, 235, 0.08);
+  --grid-line-major: rgba(37, 99, 235, 0.16);
+}
+
+.dark {
+  --bg-primary: #0e1015;
+  --bg-secondary: #161922;
+  --bg-surface: #12151c;
+  --border-color: #272c38;
+  --text-primary: #f2efe9;
+  --text-secondary: #b4bac4;
+  --text-muted: #7f8794;
+  --accent-orange: #e06b47;
+  --accent-orange-hover: #ea7d5b;
+  --accent-cobalt: #4f8bff;
+  --accent-emerald: #10b981;
+  --grid-line: rgba(79, 139, 255, 0.07);
+  --grid-line-major: rgba(79, 139, 255, 0.15);
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    background-color: var(--bg-primary);
+    color: var(--text-primary);
+  }
+
+  body {
+    font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+    background-color: var(--bg-primary);
+    color: var(--text-primary);
+    -webkit-font-smoothing: antialiased;
+    overflow-x: hidden;
+  }
+
+  h1,
+  h2,
+  h3 {
+    font-family: 'Syne', 'Space Grotesk', sans-serif;
+  }
+
+  h4,
+  h5,
+  h6 {
+    font-family: 'Space Grotesk', sans-serif;
+  }
+}
+
+/* 3D card helpers */
+.perspective-1200 {
+  perspective: 1200px;
+}
+
+.preserve-3d {
+  transform-style: preserve-3d;
+}
+
+.backface-hidden {
+  backface-visibility: hidden;
+  -webkit-backface-visibility: hidden;
+}
+
+.rotate-y-180 {
+  transform: rotateY(180deg);
+}
+
+.rotate-x-180 {
+  transform: rotateX(180deg);
+}
+
+/* Blueprint subtle scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--bg-primary);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--border-color);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--accent-cobalt);
+}
